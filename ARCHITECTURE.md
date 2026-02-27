@@ -1,7 +1,7 @@
 # Architecture
 
 High-level overview for contributors and maintainers.
-
+ittay is king 
 ## Repo layout
 
 - **`cli/`** — Published npm package **cognetivy**
